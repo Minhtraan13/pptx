@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MKAIRO.AI Ultimate</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/pptxgenjs/dist/pptxgen.bundle.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">MKAIRO.AI</div>
+
+<div class="subtitle">
+AI tạo PowerPoint tự động<br>
+ChatGPT • Gemini • DeepSeek
+</div>
+
+<div id="form">
+
+<label>Môn học</label>
+<select id="subject">
+<option>Toán</option>
+<option>Ngữ văn</option>
+<option>Ngoại ngữ</option>
+<option>Khoa học tự nhiên</option>
+<option>Lịch sử và Địa lí</option>
+</select>
+
+<label>Chủ đề bài học</label>
+<input id="topic" type="text" placeholder="Nhập chủ đề">
+
+<label>Lớp</label>
+<select id="grade">
+<option>6</option><option>7</option><option>8</option><option>9</option>
+<option>10</option><option>11</option><option>12</option>
+</select>
+
+<label>Số slide</label>
+<input id="slides" type="number" value="8">
+
+<label>ChatGPT API KEY</label>
+<input id="openai" type="text" placeholder="Nhập API key">
+
+<label>Gemini API KEY</label>
+<input id="gemini" type="text" placeholder="Nhập API key">
+
+<label>DeepSeek API KEY</label>
+<input id="deepseek" type="text" placeholder="Nhập API key">
+
+<button onclick="startAI()">TẠO POWERPOINT</button>
+
+</div>
+
+<div class="loading" id="loading">
+<h3>🤖 AI đang xử lý...</h3>
+<p id="status">Chuẩn bị...</p>
+<div class="progress">
+<div class="progress-bar" id="bar"></div>
+</div>
+<p id="percent">0%</p>
+</div>
+
+<div class="preview" id="preview">
+<h3>Preview slide</h3>
+<div id="slidesPreview"></div>
+<button class="download" onclick="downloadPPT()">⬇ Tải PowerPoint</button>
+</div>
+
+<footer>© 2026 MKAIRO.AI Ultimate</footer>
+
+</div>
+
+<script src="ai.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
